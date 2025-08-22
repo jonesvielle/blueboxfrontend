@@ -10,6 +10,12 @@
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+  --color-darkestneutral: #080f25;
+  --color-grayneutral: #aeb9e1;
+  --color-darkblueneutral: #212c4d;
+  --color-lineneutral: #37446b;
+  --color-darksecondary: #101935;
+  --color-secondarycyan: #57c3ff;
 }
 
 @media (prefers-color-scheme: dark) {
